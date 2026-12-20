@@ -84,7 +84,12 @@ header {
   background-color: var(--white);
   display: grid;
 }
-
+.book-details {
+  background-color: var(--blue-700);
+  color: var(--white);
+  align-self: end;
+  margin-bottom: var(--spacing-xl)
+}
 /* Main #############*/
 
 /*  **************/
