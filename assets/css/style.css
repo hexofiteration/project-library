@@ -71,6 +71,7 @@ select {
 header {
   color: var(--white);
   text-align: center;
+  margin: var(--spacing-xl) 0 var(--spacing-xl) 0;
 }
 /*  #############*/
 
@@ -78,18 +79,34 @@ header {
 .container {
   display: grid;
   grid-template-columns: repeat(auto-fit, 200px);
-  grid-auto-rows: 300px;
+  grid-auto-rows: 200px;
   gap: var(--spacing-m);
+  justify-content: center;
 }
 .card{
   background-color: var(--white);
   display: grid;
 }
+
+.new-book button {
+  height: 50px;
+  width: 100px;
+  align-self: center;
+  justify-self: center;
+}
 .book-details {
   background-color: var(--blue-700);
   color: var(--white);
-  align-self: end;
-  margin-bottom: var(--spacing-xl)
+  align-self: center;
+  font-weight: bold;
+  border-right: 5px solid var(--white);
+  padding: var(--spacing-s);
+}
+.book-title {
+  font-size: 1.25rem;
+}
+.book-pages{
+  font-size: 0.875rem;
 }
 /* Main #############*/
 
