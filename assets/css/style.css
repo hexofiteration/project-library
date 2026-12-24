@@ -1,11 +1,7 @@
 :root {
-  --white: hsl(0, 0%, 100%);
-  --blue-200: hsl(224, 100%, 95%);
-  --blue-400: hsl(220, 100%, 64%);
-  --blue-600: hsl(228, 100%, 60%);
-  --blue-700: hsl(228, 99%, 58%);
-  --black: hsl(0, 0%, 0%);
-  --orange: hsl(19, 100%, 54%);
+  --ivory: #F2F5EA;
+  --jet-black: #2C363F;
+  --dark-garnet: #6B0504;
   
   --spacing-xs: 0.25rem;
   --spacing-s: 0.5rem;
@@ -26,7 +22,7 @@
 body {
   min-height: 100vh;
   line-height: 1.5;
-  background-color: var(--blue-700);
+  background-color: var(--jet-black);
   font-family: "Inter", sans-serif;
 }
 
@@ -68,9 +64,12 @@ textarea,
 select {
   font: inherit;
 }
+
+h1 {
+  color: var(--ivory);
+}
 /*  **************/
 header {
-  color: var(--white);
   text-align: center;
   margin: var(--spacing-xl) 0 var(--spacing-xl) 0;
 }
@@ -85,37 +84,42 @@ header {
   justify-content: center;
 }
 .card{
-  background-color: var(--white);
+  background-color: var(--ivory);
   display: grid;
 }
 .new-book {
-  background: var(--blue-700);
+  background: var(--jet-black);
 }
 .new-book button {
   height: 50px;
   width: 100px;
   align-self: center;
   justify-self: center;
-  border: 5px solid var(--white);
+  border: 5px solid var(--ivory);
   background: transparent;
-  color: var(--white);
+  color: var(--ivory);
   font-weight: bold;
   border-radius: 5px;
 }
 .new-book button:hover {
+  color: var(--jet-black);
   border: none;
-  background: var(--orange);
+  background: var(--ivory);
 }
 .book-details {
-  background-color: var(--blue-700);
-  color: var(--white);
   align-self: center;
   font-weight: bold;
-  border: 5px solid var(--white);
+  border: 5px solid var(--ivory);
   padding: var(--spacing-s);
+}
+
+.book-author,
+.book-pages {
+  color: var(--dark-garnet);
 }
 .book-title {
   font-size: 1.25rem;
+  color: var(--jet-black);
 }
 .book-pages{
   font-size: 0.875rem;
