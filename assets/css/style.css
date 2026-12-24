@@ -5,6 +5,7 @@
   --blue-600: hsl(228, 100%, 60%);
   --blue-700: hsl(228, 99%, 58%);
   --black: hsl(0, 0%, 0%);
+  --orange: hsl(19, 100%, 54%);
   
   --spacing-xs: 0.25rem;
   --spacing-s: 0.5rem;
@@ -87,19 +88,30 @@ header {
   background-color: var(--white);
   display: grid;
 }
-
+.new-book {
+  background: var(--blue-700);
+}
 .new-book button {
   height: 50px;
   width: 100px;
   align-self: center;
   justify-self: center;
+  border: 5px solid var(--white);
+  background: transparent;
+  color: var(--white);
+  font-weight: bold;
+  border-radius: 5px;
+}
+.new-book button:hover {
+  border: none;
+  background: var(--orange);
 }
 .book-details {
   background-color: var(--blue-700);
   color: var(--white);
   align-self: center;
   font-weight: bold;
-  border-right: 5px solid var(--white);
+  border: 5px solid var(--white);
   padding: var(--spacing-s);
 }
 .book-title {
